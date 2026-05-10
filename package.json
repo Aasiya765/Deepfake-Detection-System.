@@ -1,0 +1,56 @@
+{
+  "name": "deepfake-detector-frontend",
+  "version": "1.0.0",
+  "description": "React dashboard for deepfake detection system",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.16.0",
+    "axios": "^1.6.0",
+    "tailwindcss": "^3.3.0",
+    "postcss": "^8.4.31",
+    "autoprefixer": "^10.4.16",
+    "recharts": "^2.10.0",
+    "react-icons": "^4.12.0",
+    "react-hot-toast": "^2.4.1",
+    "zustand": "^4.4.0",
+    "lodash": "^4.17.21",
+    "framer-motion": "^10.16.0",
+    "date-fns": "^2.30.0",
+    "lucide-react": "^0.292.0",
+    "classnames": "^2.3.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "eslint": "^8.51.0",
+    "prettier": "^3.0.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "lint": "eslint src/",
+    "format": "prettier --write src/"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

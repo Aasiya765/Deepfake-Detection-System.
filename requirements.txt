@@ -1,0 +1,70 @@
+# Core ML & Deep Learning
+torch==2.1.0
+torchvision==0.16.0
+torchaudio==0.16.0
+pytorch-lightning==2.1.0
+numpy==1.24.3
+scipy==1.11.1
+
+# Data Processing & Analysis
+pandas==2.0.3
+opencv-python==4.8.0.74
+scikit-image==0.21.0
+Pillow==10.0.0
+
+# Face Detection & Preprocessing
+mtcnn==0.1.1
+dlib==19.24.0
+mediapipe==0.8.11
+
+# Model Training & Optimization
+scikit-learn==1.3.0
+optuna==3.13.0
+albumentations==1.3.0  # Advanced image augmentation
+
+# Explainability & Visualization
+matplotlib==3.7.2
+seaborn==0.12.2
+plotly==5.17.0
+grad-cam==1.4.6
+
+# Web Deployment
+streamlit==1.27.0
+fastapi==0.103.0
+uvicorn==0.23.2
+python-multipart==0.0.6
+
+# API & Web Utilities
+requests==2.31.0
+aiofiles==23.1.0
+
+# Configuration Management
+pyyaml==6.0
+python-dotenv==1.0.0
+
+# Logging & Monitoring
+tensorboard==2.14.0
+wandb==0.15.8
+
+# Testing
+pytest==7.4.0
+pytest-cov==4.1.0
+
+# Code Quality
+black==23.9.1
+flake8==6.1.0
+isort==5.12.0
+mypy==1.5.1
+
+# Utilities
+tqdm==4.66.1
+joblib==1.3.1
+pydantic==2.3.0
+
+# Documentation
+sphinx==7.2.5
+sphinx-rtd-theme==1.3.0
+
+# Deployment Tools
+docker==6.1.3
+gunicorn==21.2.0
